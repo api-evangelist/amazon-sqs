@@ -317,7 +317,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -389,6 +389,9 @@ artifacts:
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-sqs-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -413,6 +416,18 @@ artifacts:
   openapi/amazon-sqs-tags-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  overlays/amazon-sqs-messages-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-sqs-permissions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-sqs-queues-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-sqs-tags-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/amazon-sqs-packages.yml:
     method: searched
     evidence: declared in the artifact
@@ -474,9 +489,6 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   skills/amazon-sqs-send-and-process-messages.md:
-    method: generated
-    evidence: declared in the artifact
-  sla/amazon-sqs-sla.yml:
     method: generated
     evidence: declared in the artifact
   smithy/sqs-2012-11-05.json:
